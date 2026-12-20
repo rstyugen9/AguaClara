@@ -1,0 +1,17 @@
+{
+  "name": "aguaclara",
+  "version": "1.0.0",
+  "description": "Gestión de solicitudes y entregas de agua por pipa en colonias",
+  "main": "src/service.js",
+  "bin": { "aguaclara": "src/cli.js" },
+  "scripts": {
+    "test": "node --test",
+    "coverage": "node --test --experimental-test-coverage",
+    "build": "node --check src/states.js && node --check src/repository.js && node --check src/service.js && node --check src/cli.js",
+    "demo": "node scripts/datos_demo.js",
+    "audit": "npm audit --audit-level=high"
+  },
+  "engines": { "node": ">=22.13" },
+  "license": "MIT",
+  "dependencies": {}
+}
