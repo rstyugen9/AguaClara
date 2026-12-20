@@ -3,12 +3,12 @@ Sistema para gestionar solicitudes y entregas de agua por pipa en colonias con a
 Versión: 1.0.0 · Node.js + SQLite
 
 ## Requisitos
-Node.js 22.13 o superior (recomendado 24 LTS).
+Node.js 22.13 o superior (probado en 22 y 26).
 
 ## Instalación y ejecución
 ```bash
 cd 03_Software
-npm install
+npm ci
 npm run demo                 # carga datos ficticios y muestra el resultado
 node src/cli.js ayuda        # lista de comandos
 ```
